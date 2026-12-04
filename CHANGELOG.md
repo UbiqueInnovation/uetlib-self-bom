@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 6.2.1
+
+- `uetlib-job` updated to
+  `6.2.1`: [Changelog/6.2.1](https://github.com/UbiqueInnovation/uetlib-job/blob/main/CHANGELOG.md#621) [Diff/6.2.0-6.2.1](https://github.com/UbiqueInnovation/uetlib-job/compare/v6.2.0...v6.2.1)
+- `uetlib-storage` updated to
+  `3.1.1`: [Changelog/3.1.1](https://github.com/UbiqueInnovation/uetlib-storage/blob/main/CHANGELOG.md#311) [Diff/3.1.0-3.1.1](https://github.com/UbiqueInnovation/uetlib-storage/compare/v3.1.0...v3.1.1)
+
 ## 6.2.0
 
 - `uetlib-job` updated to
